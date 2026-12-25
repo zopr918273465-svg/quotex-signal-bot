@@ -1,31 +1,80 @@
 {
- "ts": 1798092184.7604213,
- "when_utc": "2026-12-24T06:03:04+00:00",
+ "ts": 1798178590.4780722,
+ "when_utc": "2026-12-25T06:03:10+00:00",
  "range": "6d",
  "pairs": {
-  "USDCAD": {
+  "USDJPY": {
    "ok": true,
-   "candles_1m": 7420,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:03:03",
+   "candles_1m": 7376,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:03:08",
    "last_age_min": 0.0,
-   "source": "USDCAD=X",
-   "candles_1h": 127,
+   "source": "USDJPY=X",
+   "candles_1h": 125,
    "candles_4h": 32,
    "quality_ok": true,
    "quality": {
     "activity": 2.0,
-    "volume_pips": 3.64
+    "volume_pips": 1.45
    },
    "backtest": {
-    "steps": 993,
-    "signals": 0,
-    "filtered": 68,
+    "steps": 985,
+    "signals": 4,
+    "filtered": 145,
     "pb_stats": {
-     "no_htf_data": 598,
-     "no_aligned_trend": 316,
-     "filtered": 68,
-     "no_pullback": 6
+     "no_htf_data": 597,
+     "no_pullback": 23,
+     "filtered": 145,
+     "no_aligned_trend": 199,
+     "signals": 4
+    },
+    "chosen_durations": {
+     "d10": 4
+    },
+    "chosen_result": {
+     "wins": 2,
+     "n": 4
+    },
+    "by_duration": {
+     "d5": {
+      "wins": 1,
+      "n": 4
+     },
+     "d10": {
+      "wins": 2,
+      "n": 4
+     },
+     "d15": {
+      "wins": 2,
+      "n": 4
+     }
+    },
+    "truncated": false
+   }
+  },
+  "USDCAD": {
+   "ok": true,
+   "candles_1m": 7300,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:02:52",
+   "last_age_min": 0.5,
+   "source": "USDCAD=X",
+   "candles_1h": 127,
+   "candles_4h": 32,
+   "quality_ok": false,
+   "quality": {
+    "activity": 0.0,
+    "volume_pips": 1.15
+   },
+   "backtest": {
+    "steps": 973,
+    "signals": 0,
+    "filtered": 90,
+    "pb_stats": {
+     "no_htf_data": 597,
+     "no_aligned_trend": 243,
+     "filtered": 90,
+     "no_pullback": 36
     },
     "chosen_durations": {},
     "chosen_result": {
@@ -38,81 +87,97 @@
   },
   "USDCHF": {
    "ok": true,
-   "candles_1m": 7430,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:03:14",
+   "candles_1m": 7310,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:03:22",
    "last_age_min": 0.1,
    "source": "USDCHF=X",
-   "candles_1h": 125,
+   "candles_1h": 123,
    "candles_4h": 32,
    "quality_ok": true,
    "quality": {
-    "activity": 1.56,
-    "volume_pips": 1.39
+    "activity": 2.0,
+    "volume_pips": 2.43
    },
    "backtest": {
-    "steps": 995,
-    "signals": 0,
-    "filtered": 61,
+    "steps": 971,
+    "signals": 3,
+    "filtered": 101,
     "pb_stats": {
-     "no_htf_data": 599,
-     "no_aligned_trend": 316,
-     "filtered": 61,
-     "no_pullback": 16
+     "no_htf_data": 597,
+     "no_aligned_trend": 213,
+     "filtered": 101,
+     "no_pullback": 44,
+     "signals": 3
     },
-    "chosen_durations": {},
+    "chosen_durations": {
+     "d10": 3
+    },
     "chosen_result": {
-     "wins": 0,
-     "n": 0
+     "wins": 3,
+     "n": 3
     },
-    "by_duration": {},
+    "by_duration": {
+     "d5": {
+      "wins": 1,
+      "n": 3
+     },
+     "d10": {
+      "wins": 3,
+      "n": 3
+     },
+     "d15": {
+      "wins": 2,
+      "n": 3
+     }
+    },
     "truncated": false
    }
   },
   "EURJPY": {
    "ok": true,
    "candles_1m": 7456,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:03:28",
-   "last_age_min": 0.0,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:03:32",
+   "last_age_min": 0.1,
    "source": "EURJPY=X",
    "candles_1h": 126,
    "candles_4h": 32,
    "quality_ok": true,
    "quality": {
     "activity": 2.0,
-    "volume_pips": 1.28
+    "volume_pips": 6.27
    },
    "backtest": {
-    "steps": 1002,
-    "signals": 1,
-    "filtered": 76,
+    "steps": 1000,
+    "signals": 4,
+    "filtered": 47,
     "pb_stats": {
      "no_htf_data": 602,
-     "no_aligned_trend": 265,
-     "filtered": 76,
+     "no_aligned_trend": 282,
+     "filtered": 47,
      "no_pullback": 49,
-     "signals": 1
+     "signals": 4
     },
     "chosen_durations": {
-     "d10": 1
+     "d10": 4
     },
     "chosen_result": {
-     "wins": 0,
-     "n": 1
+     "wins": 3,
+     "n": 4
     },
     "by_duration": {
      "d5": {
-      "wins": 0,
-      "n": 1
+      "wins": 3,
+      "n": 4
      },
      "d10": {
-      "wins": 0,
-      "n": 1
+      "wins": 3,
+      "n": 4
      },
      "d15": {
-      "wins": 0,
-      "n": 1
+      "wins": 4,
+      "n": 4
      }
     },
     "truncated": false
@@ -120,9 +185,9 @@
   },
   "GBPJPY": {
    "ok": true,
-   "candles_1m": 7456,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:03:40",
+   "candles_1m": 7415,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:03:38",
    "last_age_min": 0.1,
    "source": "GBPJPY=X",
    "candles_1h": 126,
@@ -130,39 +195,38 @@
    "quality_ok": true,
    "quality": {
     "activity": 2.0,
-    "volume_pips": 1.79
+    "volume_pips": 8.83
    },
    "backtest": {
-    "steps": 1002,
+    "steps": 994,
     "signals": 5,
     "filtered": 73,
     "pb_stats": {
-     "no_htf_data": 602,
+     "no_htf_data": 601,
+     "no_aligned_trend": 256,
      "filtered": 73,
-     "no_aligned_trend": 260,
-     "no_pullback": 41,
+     "no_pullback": 36,
      "signals": 5
     },
     "chosen_durations": {
-     "d10": 4,
-     "d5": 1
+     "d10": 5
     },
     "chosen_result": {
-     "wins": 1,
+     "wins": 3,
      "n": 5
     },
     "by_duration": {
      "d5": {
-      "wins": 1,
+      "wins": 3,
       "n": 5
      },
      "d10": {
-      "wins": 1,
-      "n": 4
+      "wins": 3,
+      "n": 5
      },
      "d15": {
-      "wins": 1,
-      "n": 4
+      "wins": 3,
+      "n": 5
      }
     },
     "truncated": false
@@ -170,48 +234,48 @@
   },
   "EURGBP": {
    "ok": true,
-   "candles_1m": 7430,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:03:53",
-   "last_age_min": 0.1,
+   "candles_1m": 7289,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:02:08",
+   "last_age_min": 1.7,
    "source": "EURGBP=X",
-   "candles_1h": 126,
+   "candles_1h": 125,
    "candles_4h": 32,
-   "quality_ok": false,
+   "quality_ok": true,
    "quality": {
     "activity": 2.0,
-    "volume_pips": 0.96
+    "volume_pips": 1.31
    },
    "backtest": {
-    "steps": 1001,
-    "signals": 1,
-    "filtered": 106,
+    "steps": 978,
+    "signals": 3,
+    "filtered": 73,
     "pb_stats": {
-     "no_htf_data": 600,
-     "no_aligned_trend": 267,
-     "filtered": 106,
-     "no_pullback": 14,
-     "signals": 1
+     "no_htf_data": 598,
+     "no_aligned_trend": 273,
+     "filtered": 73,
+     "no_pullback": 11,
+     "signals": 3
     },
     "chosen_durations": {
-     "d10": 1
+     "d10": 3
     },
     "chosen_result": {
-     "wins": 0,
-     "n": 1
+     "wins": 2,
+     "n": 3
     },
     "by_duration": {
      "d5": {
-      "wins": 0,
-      "n": 1
+      "wins": 2,
+      "n": 3
      },
      "d10": {
-      "wins": 0,
-      "n": 1
+      "wins": 2,
+      "n": 3
      },
      "d15": {
-      "wins": 0,
-      "n": 1
+      "wins": 2,
+      "n": 3
      }
     },
     "truncated": false
@@ -219,11 +283,60 @@
   },
   "AUDJPY": {
    "ok": true,
-   "candles_1m": 7457,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:04:08",
-   "last_age_min": 0.0,
+   "candles_1m": 7441,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:03:47",
+   "last_age_min": 0.2,
    "source": "AUDJPY=X",
+   "candles_1h": 126,
+   "candles_4h": 32,
+   "quality_ok": true,
+   "quality": {
+    "activity": 2.0,
+    "volume_pips": 2.17
+   },
+   "backtest": {
+    "steps": 1000,
+    "signals": 1,
+    "filtered": 110,
+    "pb_stats": {
+     "no_htf_data": 602,
+     "no_pullback": 66,
+     "filtered": 110,
+     "no_aligned_trend": 212,
+     "signals": 1
+    },
+    "chosen_durations": {
+     "d10": 1
+    },
+    "chosen_result": {
+     "wins": 1,
+     "n": 1
+    },
+    "by_duration": {
+     "d5": {
+      "wins": 1,
+      "n": 1
+     },
+     "d10": {
+      "wins": 1,
+      "n": 1
+     },
+     "d15": {
+      "wins": 1,
+      "n": 1
+     }
+    },
+    "truncated": false
+   }
+  },
+  "CADJPY": {
+   "ok": true,
+   "candles_1m": 7418,
+   "first": "2026-12-18 00:00:00",
+   "last": "2026-12-25 06:04:08",
+   "last_age_min": 0.0,
+   "source": "CADJPY=X",
    "candles_1h": 126,
    "candles_4h": 32,
    "quality_ok": true,
@@ -232,192 +345,125 @@
     "volume_pips": 1.88
    },
    "backtest": {
-    "steps": 1002,
+    "steps": 999,
     "signals": 3,
-    "filtered": 102,
+    "filtered": 106,
     "pb_stats": {
-     "no_htf_data": 602,
-     "no_aligned_trend": 198,
-     "filtered": 102,
-     "no_pullback": 82,
+     "no_htf_data": 601,
+     "no_aligned_trend": 225,
+     "filtered": 106,
+     "no_pullback": 45,
      "signals": 3
     },
     "chosen_durations": {
      "d10": 3
     },
     "chosen_result": {
-     "wins": 0,
+     "wins": 3,
      "n": 3
     },
     "by_duration": {
      "d5": {
-      "wins": 0,
+      "wins": 1,
       "n": 3
      },
      "d10": {
-      "wins": 0,
+      "wins": 3,
       "n": 3
      },
      "d15": {
-      "wins": 0,
+      "wins": 2,
       "n": 3
      }
     },
-    "truncated": false
-   }
-  },
-  "EURCHF": {
-   "ok": true,
-   "candles_1m": 7392,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:04:20",
-   "last_age_min": 0.1,
-   "source": "EURCHF=X",
-   "candles_1h": 126,
-   "candles_4h": 32,
-   "quality_ok": true,
-   "quality": {
-    "activity": 2.0,
-    "volume_pips": 2.89
-   },
-   "backtest": {
-    "steps": 999,
-    "signals": 1,
-    "filtered": 201,
-    "pb_stats": {
-     "no_htf_data": 596,
-     "no_aligned_trend": 182,
-     "filtered": 201,
-     "no_pullback": 2,
-     "signals": 1
-    },
-    "chosen_durations": {
-     "d10": 1
-    },
-    "chosen_result": {
-     "wins": 0,
-     "n": 1
-    },
-    "by_duration": {
-     "d5": {
-      "wins": 0,
-      "n": 1
-     },
-     "d10": {
-      "wins": 0,
-      "n": 1
-     },
-     "d15": {
-      "wins": 0,
-      "n": 1
-     }
-    },
-    "truncated": false
-   }
-  },
-  "NZDJPY": {
-   "ok": true,
-   "candles_1m": 7457,
-   "first": "2026-12-17 00:00:00",
-   "last": "2026-12-24 06:04:35",
-   "last_age_min": 0.0,
-   "source": "NZDJPY=X",
-   "candles_1h": 126,
-   "candles_4h": 32,
-   "quality_ok": true,
-   "quality": {
-    "activity": 2.0,
-    "volume_pips": 2.06
-   },
-   "backtest": {
-    "steps": 1002,
-    "signals": 0,
-    "filtered": 105,
-    "pb_stats": {
-     "no_htf_data": 602,
-     "no_aligned_trend": 252,
-     "filtered": 105,
-     "no_pullback": 37
-    },
-    "chosen_durations": {},
-    "chosen_result": {
-     "wins": 0,
-     "n": 0
-    },
-    "by_duration": {},
     "truncated": false
    }
   }
  },
  "problems": [],
  "totals": {
-  "signals": 11,
-  "filtered": 792,
+  "signals": 23,
+  "filtered": 745,
   "by_duration": {
    "d5": {
-    "wins": 1,
-    "n": 11
+    "wins": 12,
+    "n": 23
    },
    "d10": {
-    "wins": 1,
-    "n": 10
+    "wins": 17,
+    "n": 23
    },
    "d15": {
-    "wins": 1,
-    "n": 10
+    "wins": 16,
+    "n": 23
    }
   }
  },
  "live_audit": {
   "EURUSD": {
-   "live": false,
-   "why": "مفيش بيانات كفاية"
-  },
-  "USDJPY": {
-   "age_sec": -59,
-   "candles": 363,
-   "src": "USDJPY=X",
-   "quality": {
-    "activity": 1.87,
-    "volume_pips": 0.98
-   },
-   "live": true,
-   "quality_ok": false
-  },
-  "GBPUSD": {
-   "live": false,
-   "why": "مفيش بيانات كفاية"
-  },
-  "AUDUSD": {
-   "age_sec": 3840,
-   "candles": 1300,
-   "src": "6A=F",
+   "age_sec": 43329,
+   "candles": 211,
+   "src": "6E=F",
    "quality": {
     "activity": 1.25,
-    "volume_pips": 1.82
+    "volume_pips": 1.13
+   },
+   "live": false,
+   "quality_ok": true
+  },
+  "USDJPY": {
+   "age_sec": -43,
+   "candles": 364,
+   "src": "USDJPY=X",
+   "quality": {
+    "activity": 2.0,
+    "volume_pips": 1.34
+   },
+   "live": true,
+   "quality_ok": true,
+   "selected": true
+  },
+  "GBPUSD": {
+   "age_sec": 43329,
+   "candles": 207,
+   "src": "6B=F",
+   "quality": {
+    "activity": 0.62,
+    "volume_pips": 1.13
+   },
+   "live": false,
+   "quality_ok": true
+  },
+  "AUDUSD": {
+   "age_sec": 43329,
+   "candles": 208,
+   "src": "6A=F",
+   "quality": {
+    "activity": 0.62,
+    "volume_pips": 1.31
    },
    "live": false,
    "quality_ok": true
   },
   "USDCAD": {
-   "age_sec": 0,
-   "candles": 363,
+   "age_sec": -43,
+   "candles": 353,
    "src": "USDCAD=X",
    "quality": {
-    "activity": 2.0,
-    "volume_pips": 3.69
+    "activity": 0.0,
+    "volume_pips": 1.15
    },
    "live": true,
    "quality_ok": true,
    "selected": true
   },
   "USDCHF": {
-   "age_sec": -61,
-   "candles": 364,
+   "age_sec": -44,
+   "candles": 362,
    "src": "USDCHF=X",
    "quality": {
-    "activity": 1.56,
-    "volume_pips": 1.4
+    "activity": 2.0,
+    "volume_pips": 2.5
    },
    "live": true,
    "quality_ok": true,
@@ -428,166 +474,137 @@
    "why": "مفيش بيانات كفاية"
   },
   "EURJPY": {
-   "age_sec": -59,
+   "age_sec": -57,
    "candles": 364,
    "src": "EURJPY=X",
    "quality": {
     "activity": 2.0,
-    "volume_pips": 1.27
+    "volume_pips": 6.27
    },
    "live": true,
    "quality_ok": true,
    "selected": true
   },
   "GBPJPY": {
-   "age_sec": -61,
-   "candles": 364,
+   "age_sec": -59,
+   "candles": 362,
    "src": "GBPJPY=X",
    "quality": {
     "activity": 2.0,
-    "volume_pips": 1.78
+    "volume_pips": 9.76
    },
    "live": true,
    "quality_ok": true,
    "selected": true
   },
   "EURGBP": {
-   "age_sec": 0,
-   "candles": 363,
+   "age_sec": 1,
+   "candles": 320,
    "src": "EURGBP=X",
    "quality": {
     "activity": 2.0,
-    "volume_pips": 1.01
+    "volume_pips": 1.31
    },
    "live": true,
    "quality_ok": true,
    "selected": true
   },
   "AUDJPY": {
-   "age_sec": -62,
-   "candles": 364,
+   "age_sec": -44,
+   "candles": 360,
    "src": "AUDJPY=X",
    "quality": {
     "activity": 2.0,
-    "volume_pips": 1.9
+    "volume_pips": 2.05
    },
    "live": true,
    "quality_ok": true,
    "selected": true
   },
   "EURCHF": {
-   "age_sec": -61,
-   "candles": 364,
-   "src": "EURCHF=X",
-   "quality": {
-    "activity": 2.0,
-    "volume_pips": 3.0
-   },
-   "live": true,
-   "quality_ok": true,
-   "selected": true
+   "live": false,
+   "why": "مفيش بيانات كفاية"
   },
   "CADJPY": {
-   "age_sec": -62,
-   "candles": 364,
+   "age_sec": -40,
+   "candles": 347,
    "src": "CADJPY=X",
    "quality": {
     "activity": 2.0,
-    "volume_pips": 0.8
-   },
-   "live": true,
-   "quality_ok": false
-  },
-  "NZDJPY": {
-   "age_sec": -62,
-   "candles": 364,
-   "src": "NZDJPY=X",
-   "quality": {
-    "activity": 2.0,
-    "volume_pips": 2.08
+    "volume_pips": 1.83
    },
    "live": true,
    "quality_ok": true,
    "selected": true
   },
-  "EURCAD": {
-   "age_sec": -63,
-   "candles": 364,
-   "src": "EURCAD=X",
+  "NZDJPY": {
+   "age_sec": -37,
+   "candles": 361,
+   "src": "NZDJPY=X",
    "quality": {
     "activity": 2.0,
-    "volume_pips": 2.2
+    "volume_pips": 5.9
+   },
+   "live": true,
+   "quality_ok": true
+  },
+  "EURCAD": {
+   "age_sec": -43,
+   "candles": 362,
+   "src": "EURCAD=X",
+   "quality": {
+    "activity": 0.0,
+    "volume_pips": 0.72
    },
    "live": true,
    "quality_ok": true
   },
   "AUDCAD": {
-   "age_sec": -63,
-   "candles": 364,
-   "src": "AUDCAD=X",
-   "quality": {
-    "activity": 2.0,
-    "volume_pips": 3.92
-   },
-   "live": true,
-   "quality_ok": true
+   "live": false,
+   "why": "مفيش بيانات كفاية"
   },
   "CHFJPY": {
-   "age_sec": -63,
-   "candles": 364,
+   "age_sec": 1,
+   "candles": 343,
    "src": "CHFJPY=X",
    "quality": {
     "activity": 2.0,
-    "volume_pips": 1.9
+    "volume_pips": 6.36
    },
    "live": true,
    "quality_ok": true
   },
   "GBPCHF": {
-   "age_sec": -62,
-   "candles": 364,
-   "src": "GBPCHF=X",
-   "quality": {
-    "activity": 2.0,
-    "volume_pips": 2.06
-   },
-   "live": true,
-   "quality_ok": true
+   "live": false,
+   "why": "مفيش بيانات كفاية"
   },
   "EURAUD": {
-   "age_sec": -62,
-   "candles": 364,
+   "age_sec": -43,
+   "candles": 361,
    "src": "EURAUD=X",
    "quality": {
-    "activity": 2.0,
-    "volume_pips": 2.54
+    "activity": 1.37,
+    "volume_pips": 0.94
    },
    "live": true,
-   "quality_ok": true
+   "quality_ok": false
   },
   "GBPAUD": {
-   "age_sec": -64,
-   "candles": 364,
-   "src": "GBPAUD=X",
-   "quality": {
-    "activity": 1.81,
-    "volume_pips": 1.5
-   },
-   "live": true,
-   "quality_ok": true
+   "live": false,
+   "why": "مفيش بيانات كفاية"
   }
  },
  "selected": [
+  "USDJPY",
   "USDCAD",
   "USDCHF",
   "EURJPY",
   "GBPJPY",
   "EURGBP",
   "AUDJPY",
-  "EURCHF",
-  "NZDJPY"
+  "CADJPY"
  ],
- "seconds": 110.8,
+ "seconds": 69.5,
  "code": "b83c1b7390",
  "full": true
 }
